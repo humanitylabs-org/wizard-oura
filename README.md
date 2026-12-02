@@ -18,7 +18,7 @@ This app runs on your own Wizard box. Your Oura data goes from Oura to your box 
 
 ## Terms
 
-Provided under GPL-3.0-only, with no warranty. You use Oura's API under your own Oura account and the Oura API Agreement you accepted when creating your application. Not affiliated with or endorsed by Oura.
+Provided under MIT, with no warranty. You use Oura's API under your own Oura account and the Oura API Agreement you accepted when creating your application. Not affiliated with or endorsed by Oura.
 
 ## How Oura maps onto the contract
 
